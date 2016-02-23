@@ -1,7 +1,8 @@
-**Topics**
+# Lab2 Preview Report
+### Topics
 * Introduce the process to boot an embedded linux system
 
-**Introduce the process to boot an embedded linux system**  
+* **Introduction**  
 
    **step1:安裝kermit**  
            kermit是一種檔案傳輸的協議，安裝了kermit最主要的目的便是能讓兩台終端機互相溝通，  
@@ -18,4 +19,12 @@
           最後利用U-boot設定板子的網路IP，來取得網路的使用權。
 
   **step4:將kernel及rootfs正式安裝到板子上，達到板子連接網路的功能**  
-            
+
+* **Related parts of our lab**  
+這次的lab主要目的是讓我們了解如何讓板子及host端達到溝通的目的，  
+有了這項先備技能之後，以後便可以利用電腦(host端)來控制硬體裝置，  
+就像一般市面上常見的嵌入式系統一樣，像是MP3撥放器、冷氣機、或是一些醫療設施─聽診器等，
+除此之外，由於現今網路的普及化，嵌入式系統與網路也脫離不了關係，
+像是我們可以想像冰箱的電腦系統與超商的電腦系統互相連接，
+當冰箱的牛奶喝完時，會自動與超商的電腦溝通，並且作補貨的動作，
+因此在這個lab中，我們也學習到一些嵌入式系統中初步的網路設定。
