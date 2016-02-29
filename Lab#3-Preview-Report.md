@@ -15,8 +15,7 @@
 * **Related parts of our lab**  
  為何需要cross compiler呢？不能直接用原生平台(例：ARM)來編譯嗎？  
  由於Compiler是一個很大的程式，需要快速運算以及較多的資源，何況在一般的嵌入式系統  
- 以ARM擔任CPU的架構下，記憶體容量是十分有限的；所以比較可行的方法是：在X86 PC環境裏  
- 編輯程式，然後使用Cross Compiler去編譯出適合ARM-CPU裡執行的目的碼。  
+ 以ARM擔任CPU的架構下，記憶體容量是十分有限的；所以比較可行的方法是：在X86 PC環境裏編輯程式，然後使用Cross Compiler去編譯出適合ARM-CPU裡執行的目的碼。  
  
 * **Questions about the topic or our lab**  
  為了節省成本，在嵌入式系統板子上使用了記憶體容量小的ARM CPU，然而利用cross compiler  
