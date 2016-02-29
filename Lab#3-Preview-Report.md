@@ -18,8 +18,7 @@
  以ARM擔任CPU的架構下，記憶體容量是十分有限的；所以比較可行的方法是：在X86 PC環境裏編輯程式，然後使用Cross Compiler去編譯出適合ARM-CPU裡執行的目的碼。  
  
 * **Questions about the topic or our lab**  
- 為了節省成本，在嵌入式系統板子上使用了記憶體容量小的ARM CPU，然而利用cross compiler便可以輕鬆的處理掉編譯時間的問題，可謂是在硬體及軟體方面都達到high performance，  
- 請問使用cross compiler並不會有其他的trade off嗎？  
+ 為了節省成本，在嵌入式系統板子上使用了記憶體容量小的ARM CPU，然而利用cross compiler便可以輕鬆的處理掉編譯時間的問題，可謂是在硬體及軟體方面都達到high performance，請問使用cross compiler並不會有其他的trade off嗎？  
 
 ### CMake  
 * **Introduction**  
