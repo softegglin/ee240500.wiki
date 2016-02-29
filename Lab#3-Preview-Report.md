@@ -33,6 +33,8 @@
  平台上的工程文件。  
 
 * **Related parts of our lab**  
- contents  
+ 在前面，我們已經透過cross compiler讓程式碼成功在x86的CPU下進行編譯，在安裝完Cmake的程式  
+ 之後，便能更有效率地找到路徑，與make中設置path的方式相比，cmake对路径的設置要容易方便得多，  
+ 也更加靈活，特别是在跨平台編譯的时候，這一點顯得更加明顯。
 * **Questions about the topic or our lab**
- contents    
+ 安裝Cmake的主要原因是因為板子和host端的作業系統不相同的原因嗎？
