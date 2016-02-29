@@ -22,16 +22,17 @@
 
 ### CMake  
 * **Introduction**  
- CMake的用途是能通過一系列的程式碼和相關的配置来生成需要的編譯器平台上的項目文件。譬如，  
- 如果一個項目需要在Windows上用VS編譯，在Linux上用make編譯，在OS X上用XCODE編譯，按以前  
- 的做法是在整個項目文件裡看三個目錄，分别放置VS的sln文件，Linux的makefile，OS X的XCODE，  
- 然後讓不同需求的人到相應的目錄用自己需要的工程文件。有了CMake以後，就不需要這三個目錄了，  
- 只要有一個给CMake讀的文件，然後CMake的UI上會需要用戶選擇目標平台，這样CMake就會生成目標  
+ CMake的用途是能通過一系列的程式碼和相關的配置来生成需要的編譯器平台上的項目文件。譬如，
+ 如果一個項目需要在Windows上用VS編譯，在Linux上用make編譯，在OS X上用XCODE編譯，按以前
+ 的做法是在整個項目文件裡看三個目錄，分别放置VS的sln文件，Linux的makefile，OS X的XCODE，
+ 然後讓不同需求的人到相應的目錄用自己需要的工程文件。有了CMake以後，就不需要這三個目錄了，
+ 只要有一個给CMake讀的文件，然後CMake的UI上會需要用戶選擇目標平台，這样CMake就會生成目標
  平台上的工程文件。  
 
 * **Related parts of our lab**  
- 在前面，我們已經透過cross compiler讓程式碼成功在x86的CPU下進行編譯，在安裝完Cmake的程式  
- 之後，便能更有效率地找到路徑，與make中設置path的方式相比，cmake对路径的設置要容易方便得多，  
+ 在前面，我們已經透過cross compiler讓程式碼成功在x86的CPU下進行編譯，在安裝完Cmake的程式
+ 之後，便能更有效率地找到路徑，與make中設置path的方式相比，cmake对路径的設置要容易方便得多，
  也更加靈活，特别是在跨平台編譯的时候，這一點顯得更加明顯。
+
 * **Questions about the topic or our lab**  
  安裝Cmake的主要原因是因為板子和host端的作業系統不相同的原因嗎？
