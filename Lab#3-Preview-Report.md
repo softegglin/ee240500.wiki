@@ -22,3 +22,16 @@
  為了節省成本，在嵌入式系統板子上使用了記憶體容量小的ARM CPU，然而利用cross compiler  
  便可以輕鬆的處理掉編譯時間的問題，可謂是在硬體及軟體方面都達到high performance，  
  請問使用cross compiler並不會有其他的trade off嗎？
+
+### CMake
+* **Introduction**  
+ CMake的用途是能通過一系列的程式碼和相關的配置来生成需要的編譯器平台上的項目文件。譬如，  
+ 如果一個項目需要在Windows上用VS編譯，在Linux上用make編譯，在OS X上用XCODE編譯，按以前  
+ 的做法是在整個項目文件裡看三個目錄，分别放置VS的sln文件，Linux的makefile，OS X的XCODE，  
+ 然後讓不同需求的人到相應的目錄用自己需要的工程文件。有了CMake以後，就不需要這三個目錄了，  
+ 只要有一個给CMake讀的文件，然後CMake的UI上會需要用戶選擇目標平台，這样CMake就會生成目標  
+ 平台上的工程文件。
+* **Related parts of our lab**  
+ contents  
+* **Questions about the topic or our lab**
+ contents    
