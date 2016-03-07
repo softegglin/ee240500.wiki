@@ -11,9 +11,12 @@
  2. 用戶不必在每個網路上機器中都有一個home的目錄。Home目錄可以被放在NFS server上，並且在網路上是隨時可以得到的。
  3. CDROM和Zip之類的存儲設備可以在網路上面被别的機器使用。如此一來，可以減少整個網路上的可移動介質設備的數量。
 
+ NFS須依賴於RPC（remote procedure call遠端程序呼叫）的協定來進行：  
+ RPC最主要的功能是指定每個NFS功能所對應的埠口(port)，並且傳遞訊息給客戶端，讓客戶端可以連接到正確的埠口。當server在啟動NFS时會隨機 
+ 取用數個埠口（小於1024），並主動向RPC註冊，因此RPC可以知道每個埠口對應的NFS功能，然后RPC固定使用port111来監聽客戶端的需求並應答客 
+ 戶端的正確埠口。
 
-
-以下是NFS最显而易见的好处： 
+启动NFS之前，RPC就要先启动，否则NFS会无法向PRC注册，另外PRC若重新启动则原来注册的端口数据就会不见，因此PRC重新启动之后，它管理的所有程序都需要重新启动来重新向PRC注册！ 
 * **Related parts of our lab**  
  contents  
 * **Questions about the topic or our lab**
