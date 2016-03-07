@@ -16,7 +16,6 @@
  取用數個埠口（小於1024），並主動向RPC註冊，因此RPC可以知道每個埠口對應的NFS功能，然后RPC固定使用port111来監聽客戶端的需求並應答客 
  戶端的正確埠口。
 
-启动NFS之前，RPC就要先启动，否则NFS会无法向PRC注册，另外PRC若重新启动则原来注册的端口数据就会不见，因此PRC重新启动之后，它管理的所有程序都需要重新启动来重新向PRC注册！ 
 * **Related parts of our lab**  
  NFS的設定內容跟其他Server比較起來算是簡單許多的，  
  主要在/etc/export下設定，其設定格式如下：
@@ -27,10 +26,10 @@
  至於權限參數中的no_root_squash，表示開放用戶端使用root身份來操作伺服器的檔案系統  
  NFS設定格式是可以並行的，像是：
  
- **/home/public  192.168.100.0/24(rw)    *(ro)**
+ **/home/public  192.168.100.0/24(rw)    *(ro)**  
  表示除了IP是在192.168.100.0/24的網段的用戶具有讀寫的權限，而其他用戶只有讀取的權限。
  
 
    
-* **Questions about the topic or our lab**
- contents   
+* **Questions about the topic or our lab**  
+ 啟動NFS之前，RPC就要先啟動，否則NFS會無法向RPC註冊，然而在lab中似乎沒有看到啟動RPC的步驟，是在啟動NFS之前時，RPC自動就會啟動了嗎？
