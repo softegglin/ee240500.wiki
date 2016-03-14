@@ -18,6 +18,12 @@
  1. Model物件包裝了資料與商業邏輯，例如操作資料庫  
  2. View表示使用者介面，顯示及編輯表單，可內嵌Ruby程式的HTML  
  3. Controller負責將資料送進送出Model，處理從外界(也就是瀏覽器)來的HTTP Request請求，與Model互動後輸出View(也就是HTML)  
+透過MVC模式可以有系統的組織程式碼，並且分離商業邏輯和使用者介面，讓前端與後端開發者可以獨立作業，也讓程式碼有著一致性的結構。而在web框架中，主要的執行步驟如下：  
+ 1. 瀏覽器發出HTTP request請求
+ 2. 負責處理的Controller操作Model資料
+ 3. Model存取資料庫
+ 4. Controller將得到的資料餵給View樣板
+ 5. 回傳最後的HTML成品給瀏覽器
 * **Related parts of our lab**  
  level5
 * **Questions about the topic or our lab**
