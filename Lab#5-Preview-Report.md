@@ -21,6 +21,6 @@
 
   透過MVC模式可以有系統的組織程式碼，並且分離商業邏輯和使用者介面，讓前端與後端開發者可以獨立作業，也讓程式碼有著一致性的結構。
 * **Related parts of our lab**  
- level5
+ 本次的lab我們使用kl25_sensors.c的程式碼擷取加速器偵測到的資料，並且使用sensors-RGraph.html將資料載入，值得注意的是在sensors-RGraph.html中是使用AJAX的方式來形成；傳統的網頁每次使用者向web伺服器傳送請求時，伺服器接收並處理完之後，會回傳一個全新的網頁，然而常常回傳前後兩者的HTML碼是差不多的，因此這個做法會浪費大量的頻寬，導致網頁介面的回應常常比主機端慢上許多；與此不同，AJAX只向伺服器取回必須的資料(有做到更動的資料)，所以在伺服器以及瀏覽器之間交換的資料大量減少，因此伺服器回應的速度相對地提升許多。順帶一提的是，由於AJAX在用戶端是採用JavaScript處理來自伺服器的回應，因此AJAX的使用者需要允許Javascript在瀏覽器上執行。
 * **Questions about the topic or our lab**
  contents    
