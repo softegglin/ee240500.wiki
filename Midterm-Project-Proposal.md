@@ -10,15 +10,14 @@
 
 ###List of software or hardware components
 硬體:
-1. Nitrogen 6x board
-   -CPU(ARM Cortex™-A9, 4cores, 1GHz)
-   -Memory(512MB-2GB DDR3的RAM, 2MB serial NOR flash)
-   -Display(不一定會用到)
-2. 三軸加速度計(FRDM-KL25Z)
-   -
-軟體:
-1. Ubuntu
-2. linux
-3. javascript
-4. ethernet
-5. C語言
+1. Nitrogen 6x board  
+   -CPU(ARM Cortex™-A9, 4cores, 1GHz)  
+   -Memory(512MB-2GB DDR3的RAM, 2MB serial NOR flash)  
+   -Display(不一定會用到)  
+2. 三軸加速度計(FRDM-KL25Z)  
+軟體:   
+1. Ubuntu  
+2. linux  
+3. javascript  
+4. ethernet  
+5. C語言  
