@@ -9,6 +9,16 @@
 3. 未來期待可以結合車子的應用，將遊戲打到的節拍所得的數據回傳給板子，再經由板子將資料傳給車子，讓車子動起來跳舞；另外一個想法則是，先制定一個可以配合迷宮的音樂，當音樂要打擊到一定的拍子以上，車子才會成功地走出迷宮。
 
 ###List of software or hardware components
-1. Nitrogen 6x board(溝通網頁以及三軸加速度計的橋樑)
-
-
+硬體:
+1. Nitrogen 6x board
+   -CPU(ARM Cortex™-A9, 4cores, 1GHz)
+   -Memory(512MB-2GB DDR3的RAM, 2MB serial NOR flash)
+   -Display(不一定會用到)
+2. 三軸加速度計(FRDM-KL25Z)
+   -
+軟體:
+1. Ubuntu
+2. linux
+3. javascript
+4. ethernet
+5. C語言
