@@ -8,6 +8,6 @@
     而嵌入式系統大概是Linux在這20年來發展和應用最有優勢的領域，隨著使用Linux嵌入系統的智慧型手機、平板電腦和物聯網的興起，都促使Linux 在嵌入系統的無可取代性，所以，加速 Linux 嵌入系統的應用和降低入門門檻，對 Linux 基金會來說，應該是提高 Linux 市佔最快也最有發展性的方向。
 
 * **Related parts of our lab**  
- 
+  bitbake是一種軟體組建自動化的工具程式，像所有的build工具一樣(譬如make，ant，jam)控制如何去構建系统並且解决構建依賴。但是又區別於功能單一的工程管理工具(比如make)，bitbake不是基于把依賴寫死了的makefile，而是收集和管理大量之間沒有依賴關係的描述文件，然後自動按照正確的順序來進行構建。有了bitbake後，OE(OpenEmbedded)便可以滿足交叉編譯以及package之間的依賴關係。
 * **Questions about the topic or our lab**
  contents  
