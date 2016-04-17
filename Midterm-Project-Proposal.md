@@ -38,6 +38,11 @@ f. After the terminal print : Start measuring……, it is successful to load FR
    to start the web application : 192.168.1.37/index.html  
 
 ###Movement definition and performaned function
+HTML
+上方會有移動的beat，用來作為input訊號。  
+右下角會有車子跳舞的狀態，當打到對應的beat，會有不同的動作。  
+左下角會有車子走迷宮的狀態，當打到對應的beat，會有不同的行走方向。  
+
 FRDM-KL25Z  
 向左右傾斜(x): 網頁上的車子左右晃動，並且車子在迷宮中向左右行走  
 向上下傾斜(y): 網頁上的車子上下跳動，並且車子在迷宮中向前行走  
