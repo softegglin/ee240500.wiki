@@ -37,3 +37,10 @@ e. Go to the project directory, and execute the cross-compiled C program(kl25z_s
 f. After the terminal print : Start measuring……, it is successful to load FRDM-KL25Z data. Use the Ubuntu FireFox browser 
    to start the web application : 192.168.1.37/index.html  
 
+###Movement definition and performaned function
+FRDM-KL25Z  
+向左右傾斜(x): 網頁上的車子左右晃動，並且車子在迷宮中向左右行走
+向上下傾斜(y): 網頁上的車子上下跳動，並且車子在迷宮中向前行走
+往下加速移動(z): 網頁上的車子旋轉移動
+
+###Game control flow(Javascript)
