@@ -33,8 +33,7 @@ d. Use the ssh to login the Nitrogen6x
 e. Go to the project directory, and execute the cross-compiled C program(kl25z_sensors)  
    root@nitrogen6x# cd /www/pages  
    root@nitrogen6x# ./kl25_sensors 0 /dev/ttyACM0  
-   (The USB-port might not be /dev/ttyACM0 here, use the command root@nitrogen6x# ls /dev to check the port name or use    
-   “tab” to auto-select  the USB-port.)  
+   (The USB-port might not be /dev/ttyACM0 here, use the command root@nitrogen6x# ls /dev to check the port name or use   “tab” to auto-select  the USB-port.)  
 f. After the terminal print : Start measuring……, it is successful to load FRDM-KL25Z data. Use the Ubuntu FireFox browser 
    to start the web application : 192.168.1.37/index.html  
 
