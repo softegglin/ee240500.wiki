@@ -23,16 +23,18 @@
 5. C語言  
 
 ###Setting up the system
-a.Cross compile the kl25z_sensor.c  
-$ arm-linux-gnueabihf-gcc -O3 -o kl25_sensors kl25_sensors.c –lm  
-b.Copy the whole project directory to the /mnt/rfs/www/pages/  
-$ sudo cp /My_project_directory_path /mnt/rfs/www/pages/  
-c.Connect the sensor board(FRDM-KL25Z) to the host board(Nitrogen6x) through the USB-OTG cable.  
-d.Use the ssh to login the Nitrogen6x  
-$ sudo ssh root@192.168.1.37(this board IP may change)  
-e.Go to the project directory, and execute the cross-compiled C program(kl25z_sensors)  
-root@nitrogen6x# cd /www/pages  
-root@nitrogen6x# ./kl25_sensors 0 /dev/ttyACM0  
-(The USB-port might not be /dev/ttyACM0 here, use the command root@nitrogen6x# ls /dev to check the port name or use “tab” to auto-select  the USB-port.)  
-f.After the terminal print : Start measuring……, it is successful to load FRDM-KL25Z data. Use the Ubuntu FireFox browser to start the web application : 192.168.1.37/index.html  
+a. Cross compile the kl25z_sensor.c  
+   $ arm-linux-gnueabihf-gcc -O3 -o kl25_sensors kl25_sensors.c –lm  
+b. Copy the whole project directory to the /mnt/rfs/www/pages/  
+   $ sudo cp /My_project_directory_path /mnt/rfs/www/pages/  
+c. Connect the sensor board(FRDM-KL25Z) to the host board(Nitrogen6x) through the USB-OTG cable.  
+d. Use the ssh to login the Nitrogen6x  
+   $ sudo ssh root@192.168.1.37(this board IP may change)  
+e. Go to the project directory, and execute the cross-compiled C program(kl25z_sensors)  
+   root@nitrogen6x# cd /www/pages  
+   root@nitrogen6x# ./kl25_sensors 0 /dev/ttyACM0  
+   (The USB-port might not be /dev/ttyACM0 here, use the command root@nitrogen6x# ls /dev to check the port name or use    
+   “tab” to auto-select  the USB-port.)  
+f. After the terminal print : Start measuring……, it is successful to load FRDM-KL25Z data. Use the Ubuntu FireFox browser 
+   to start the web application : 192.168.1.37/index.html  
 
