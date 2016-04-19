@@ -23,6 +23,6 @@
 * **Introduction**  
  QEMU（簡稱快速仿真器）是一個自由和開放源碼託管虛擬機管理程序執行硬件虛擬化。我們使用的 QEMU 屬於 hardware simulation，亦即使用軟體模擬硬體，因此效率低下是正常的。QEMU 支持多種體系結構，這使得我們甚至可以利用它測試其他平台，如 ARM 下的程序。QEMU 支持兩種操作模式：用戶模式仿真和系统模式仿真。用戶模式仿真允許一個 CPU 構建的進程在另一個 CPU 上執行（執行主機 CPU 指令的動態翻譯並相應地轉換 Linux 系統調用）。系统模式仿真允许對整個系統進行仿真，包括處理器和配套的外圍設備。在 x86 主機系统上仿真 x86 代碼時，使用 QEMU 加速器 可以實現近似本地的性能。這讓我們能夠直接在主機 CPU 上執行仿真代碼（在 Linux 上通過 kernel 模塊執行）。與 QEMU 類似的仿真器是 Bochs。Bochs 是一種機器仿真器，它不僅可以仿真 Intel® 的 i386™、i486™、Pentium®、Pentium Pro 和 Advanced Micro Devices 的 AMD64 CPU，還可以仿真常見 PC 外圍設備，如磁碟、内存、顯示器和網絡設備。Bochs 已被用於仿真 Linux、DOS 和 Windows 95/98/XP/2000/NT® 操作系统。
 * **Related parts of our lab**  
- contents  
+ QEMU的特點就是內建GDBSERVER, GDBClient透過stub可以跟QEMU的GDBSERVER交換訊息,所以可以設任意的中斷點在kernel souce的任一個地方,讓使用者觀察cpu register和相關的程式執行狀態。而QEMU也提供執行oprofile的功能，OProfile是Linux内核支持的一種性能分析機制。 它在breakpoints處建立監測點，紀錄被中斷的上下文，由配套的用戶態的工具oprof_start負責在用戶端收集數據，opreport則分析數據並给出分析報告。
 * **Questions about the topic or our lab**
  contents    
