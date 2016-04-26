@@ -13,9 +13,11 @@
  1. 在scull的device中有scull、sculla、scullp、scullc......等，請問彼此有甚麼差異。
  2. lab有個地方要我們改main.c的code，可是並沒有在main.c中找到scull_read()及scull_write()的function。
 
-### Introduce GCC toolchain
+### GPIO and I2C
 * **Introduction**  
- contents 
+   GPIO(General purpose input/output)主要的用途為供使用者由程式控制自由使用，如當clk generator, chip select, data input, data output 等等。GPIO(General Purpose I/O)：也可以說成User-Programmable General-Purpose I/O，也就是可以依照需求，將GPIO當成IO Input 或是IO Output或是Input+Output(雙向)。  
+   I2C是由 Philips公司發明的一種串行數據通信協議，僅使用兩根信號線：SerialClock（簡稱SCL）和SerialData（簡稱SDA）。I2C 是總線結構，1個Master，1個或多個Slave，各Slave設備以7位地址區分，地址後面再跟1位讀寫位，表示讀（=1）或者寫（=0）。  
+
 * **Related parts of our lab**  
  contents  
 * **Questions about the topic or our lab**
