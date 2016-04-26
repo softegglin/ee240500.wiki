@@ -19,6 +19,6 @@
    I2C是由 Philips公司發明的一種串行數據通信協議，僅使用兩根信號線：SerialClock（簡稱SCL）和SerialData（簡稱SDA）。I2C 是總線結構，1個Master，1個或多個Slave，各Slave設備以7位地址區分，地址後面再跟1位讀寫位，表示讀（=1）或者寫（=0）。  
 
 * **Related parts of our lab**  
- contents  
-* **Questions about the topic or our lab**
- contents    
+ Device Tree Blob是一個數據結構，用於描述的硬件，這源於開放固件。數據結構可以容納任何類型的數據作為內部這是一個樹命名節點和性能。device tree的基本單元是node。這些node被組織成樹狀結構，除了root node，每個node都只有一個parent。一個device tree文件中只能有一個root node。每個node中包含了若干的property/value来描述該node的一些特性。
+* **Questions about the topic or our lab**  
+DIDO板子是甚麼東西，數位信號輸入及數位信號輸出的板子嗎，在lab中用到的主要用途是什麼？
