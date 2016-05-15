@@ -12,11 +12,11 @@
 
 ###List of software or hardware components
 硬體:  
-1. sensors：ultra distance、蟑螂腳
-2. output：speaker、七段顯示器、LED
-3. 主要單元：Boe-bot robot with server motor
-軟體：
-1. Open CV
-2. Servo control code  
+1. sensors：ultra distance、蟑螂腳  
+2. output：speaker、七段顯示器、LED  
+3. 主要單元：Boe-bot robot with server motor  
+軟體：  
+1. Open CV  
+2. Servo control code    
 
 
