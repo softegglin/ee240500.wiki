@@ -16,6 +16,9 @@ OpenCV（開放原始碼之電腦視覺）包含眾多即時電腦視覺功能�
 * **Introduction**  
 Qt 的 Graphics View 是一個用來做大量 2D 物件的繪製、互動、管理的框架（framework）。透過這個架構裡的 Scene、View 和 item 的組合，Graphics View 這個框架可以提供非常有效率、而且方便使用大量物件的 2D 繪製效果；同時，也還支援旋轉、縮放、選取、動畫等等的顯示與互動效果。
 * **Related parts of our lab**  
- 
+Qt Graphics View 的架構，基本上主要有三種元件：Scene（場景）、View（顯示區域）、Item（場景內的物件）。  
+Scene為整個要顯示的場景，它提供了一個標準的介面，來配置、管理場景內的所有物體（item），Qt 預設會採用 Binary Space Partitioning Tree（BSP Tree）來做物件的管理，號稱既使 scene 裡面有上百萬個 item 也可以即時地顯示、互動。  
+View實際用來顯示 scene 的 Qt 元件，它本身不包含 item 的資料、而僅只是根據 scene 把所配置好的 item 呈現出來。他也有提供基本的卷軸功能、可以快速地用在大型的 scene 上；如果進一步透過設定 View 的參數，也可以做到縮放、移動等顯示上效果。  
+Item為scene 裡面最基本的單元，在 Scene 裡面的物體，都必須要繼承自 QGraphicsItem 這個基礎型別；這些 item 可以支援鍵盤滑鼠的互動、拖曳、item 間的群組、以及 item 間的碰撞偵測等功能。
   
 * **Questions about the topic or our lab**  
