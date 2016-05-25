@@ -15,7 +15,7 @@ RotatedRect：斜矩形類別，成員有矩形的質心center(Point2f類別)，
 Scalar：代表4元素的向量，一般用於像素顏色。  
   
 * **Questions about the topic or our lab**  
-
+現在一般市面上做影像處理都是用OpenCV處理嗎？還是有更好的處理軟體呢？
 
 ### QT or GUI framework   
 * **Introduction**  
@@ -27,3 +27,4 @@ View實際用來顯示 scene 的 Qt 元件，它本身不包含 item 的資料�
 Item為scene 裡面最基本的單元，在 Scene 裡面的物體，都必須要繼承自 QGraphicsItem 這個基礎型別；這些 item 可以支援鍵盤滑鼠的互動、拖曳、item 間的群組、以及 item 間的碰撞偵測等功能。
   
 * **Questions about the topic or our lab**  
+請問QT和OpenCV有任何關聯嗎？
