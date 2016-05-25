@@ -8,7 +8,12 @@
 OpenCV（開放原始碼之電腦視覺）包含眾多即時電腦視覺功能的函式庫，應用的領域包含影像處理、人機介面(HCI)、物件辨識......等。從英特爾1999年發布OpenCV以來，功能仍正在持續更新與增加中，目前由Willow Garage委託itseez支援，目前最新的版本為2.4.4 (Jan. 2013)，並且超過2500個函式；而OpenCV的發展動機起源於為了讓電腦視覺有更低的門檻，並充分利用 Intel 處理器的運算效能。
   
 * **Related parts of our lab**  
-
+OpenCV有定義一些基本結構，像Point、Point2f、Size、Size2f、Rect、RotatedRect、Scalar等，方便我們進行影像處理，這些結構通常都當參數輸入，或是函式內部計算之用。  
+Point：2維整數點類別，通常用於影像的座標點，成員有x和y，要是輸入浮點數的話，則四捨五入取整數。  
+Size：尺寸類別，成員有width和height，分別表示寬和長(int型態)，可用area()函式得到面積。  
+RotatedRect：斜矩形類別，成員有矩形的質心center(Point2f類別)，四周長size(Size2f類別)、旋轉角度angle(float類別)，可用points()函式得到四個頂點。  
+Scalar：代表4元素的向量，一般用於像素顏色。  
+  
 * **Questions about the topic or our lab**  
 
 
